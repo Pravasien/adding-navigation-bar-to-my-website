@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>adding a nav bar to my website</title>
+</head>
+<body>
+    <style>
+        body {
+            margin:0;
+            font-family:'Courier New', Courier, monospace;
+            background-color:white;
+        }
+        .topnav {
+            overflow:hidden;
+            background-color:aqua;
+        }
+        .topnav a {
+            float:left;
+            color:grey;
+            text-align:center;
+            padding:19px 14px;
+        }
+        .topnav a:hover {
+            background-color:grey;
+            color:greenyellow;
+        }
+        .topnav a.active {
+            background-color:grey;
+            color:orange;
+        }
+    </style>
+    <div class="topnav">
+        <a href="#Home" class="active">Home</a>
+        <a href="#main">Main</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#Contact_us">Contact Us</a>
+    </div>
+</body>
+</html>
